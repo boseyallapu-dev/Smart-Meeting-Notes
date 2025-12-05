@@ -1,0 +1,7 @@
+{
+  "name": "Scribe - AI Meeting Assistant",
+  "description": "An intelligent meeting assistant that records audio, understands context via templates, and generates structured notes using Gemini 2.5.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
